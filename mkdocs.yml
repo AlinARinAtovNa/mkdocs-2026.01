@@ -1,0 +1,9 @@
+site_name: Сайт с документацией API 
+site_description: Документация для API по работе с пользователем
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - About: about.md
+  - API Reference: dist/index.html
