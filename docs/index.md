@@ -1,17 +1,30 @@
-# Welcome to MkDocs
+# Обзор
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+## Введение
 
-## Commands
+**API** (*Application Programming Interface*) — это набор правил и инструкций, которые определяют, как различные программы или сервисы могут взаимодействовать между собой, используя запросы и ответы.
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+Пример [API Справочника](dist/index.html).
 
-## Project layout
+## Основные понятия
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+| Понятие | Описание |
+|---------|----------|
+| Пользователь | Сущность с ID, именем, почтой, адресом, возрастом и статусом |
+| Токен | Ключ для аутентификации|
+
+Основные методы:
+
+| Метод | Что делает |
+|-------|-------------|
+| GET | Получить всех |
+| POST |  Создать |
+| GET  | Получить одного |
+| PUT  | Полное обновление |
+| PATCH | Частичное обновление |
+| DELETE  | Удалить 
+
+## Пример
+
+![alt text](image-2.png)
+Рисунок 1 — Пример запроса "Получить список всех пользователей"

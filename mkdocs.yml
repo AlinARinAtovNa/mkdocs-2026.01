@@ -1,9 +1,11 @@
 site_name: Сайт с документацией API 
 site_description: Документация для API по работе с пользователем
+repo_url: https://alinarinatovna.github.io/mkdocs-2026.01/
 theme:
   name: material
 
 nav:
-  - Home: index.md
-  - About: about.md
-  - API Reference: dist/index.html
+  - Обзор: index.md
+  - Быстрый старт: about.md
+  - Авторизация: authentication.md
+  - API Справочник: dist/index.html

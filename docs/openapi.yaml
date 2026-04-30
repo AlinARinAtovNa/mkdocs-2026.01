@@ -81,7 +81,7 @@ paths:
           $ref: '#/components/responses/ServerError'
 
     put:
-      summary: Обновление пользователей по id
+      summary: Обновить пользователей по ID
       operationId: usersIdPUT
       tags:
         - users
@@ -113,7 +113,7 @@ paths:
           $ref: '#/components/responses/ServerError'
 
     patch:
-      summary: Пользователь успешно убновлен
+      summary: Обновить пользователя по ID
       operationId: usersIdPATCH
       tags:
         - users
@@ -409,42 +409,42 @@ components:
       description: Пользователь успешно удален
 
     UserNotFound:
-      description: ""
+      description: "Страница не найден"
       content:
         application/json:
           schema:
             $ref: '#/components/schemas/error'
 
     Unauthorized:
-      description: ""
+      description: "Вход без аутентификации"
       content:
         application/json:
           schema:
             $ref: '#/components/schemas/error'
 
     Conflict:
-      description: ""
+      description: "Конфликт запроса"
       content:
         application/json:
           schema:
             $ref: '#/components/schemas/error'
 
     MethodNotAllowed:
-      description: ""
+      description: "Метод не поддерживается"
       content:
         application/json:
           schema:
             $ref: '#/components/schemas/error'
 
     ServerError:
-      description: ""
+      description: "Ошибка сервера"
       content:
         application/json:
           schema:
             $ref: '#/components/schemas/error'
 
     UnprocessableEntity:
-      description: ""
+      description: "Необрабатываемый экземпляр (поля не соответствуют правилам)"
       content:
         application/json:
           schema:
